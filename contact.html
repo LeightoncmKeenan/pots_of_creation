@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Pots of Creation</title>
+<meta name="description" content="Custom planting, potting, and floral container design serving Aiken, Edgefield, and surrounding South Carolina areas.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+ <div class="header-inner">
+  <a class="brand" href="index.html"><span class="brand-name">Pots of Creation</span><span class="brand-tag">Floral &amp; container design</span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" onclick="const n=document.getElementById('main-nav');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">Menu</button>
+  <nav class="nav" id="main-nav">
+   <a href="index.html" >Home</a>
+   <a href="services.html" >Services</a>
+   <a href="gallery.html" >Gallery</a>
+   <a href="about.html" >About</a>
+   <a href="contact.html" class="nav-cta" aria-current='page'>Contact</a>
+  </nav>
+ </div>
+</header><main>
+<section class="page-hero"><span class="eyebrow">Let's connect</span><h1>Contact Pots of Creation</h1><p>Have a project in mind? Get in touch to ask a question, discuss an idea, or request a quote.</p></section>
+<section class="section"><div class="container">
+ <div class="split" style="align-items:start">
+  <div><span class="eyebrow">We'd love to hear from you</span><h2>Tell us what you'd like to grow.</h2><p>[Add a friendly note about the best way to reach her and typical response time.]</p><p><strong>Phone:</strong> [Add phone number]</p><p><strong>Email:</strong> [Add email address]</p><p><strong>Social:</strong> [Add Facebook and Instagram links]</p><p><strong>Service area:</strong> Aiken, Edgefield, and surrounding areas</p><p class="note">Replace the contact placeholders before publishing.</p></div>
+  <div class="form-card"><h3>Project inquiry</h3><p class="note">This is a visual form layout. Connect it to a form handler in RapidWeaver Elements before publishing.</p>
+   <form action="#" method="post" onsubmit="event.preventDefault();alert('This sample form is not connected yet. Please connect a form action in RapidWeaver Elements before publishing.');">
+    <div class="form-grid">
+     <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Name"></div>
+     <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com"></div>
+     <div class="field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" placeholder="Phone number"></div>
+     <div class="field"><label for="customer">I'm a...</label><select id="customer" name="customer"><option>Homeowner</option><option>Business owner</option><option>Other</option></select></div>
+     <div class="field full"><label for="project">What can we help you create?</label><textarea id="project" name="project" placeholder="Tell us about your space, ideas, and timing..."></textarea></div>
+    </div>
+    <button class="button" type="submit">Send inquiry</button>
+   </form>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer class="site-footer">
+ <div class="footer-inner">
+  <div><h3>Pots of Creation</h3><p>Thoughtful planting, colorful containers, and custom floral touches for homes and businesses.</p><p><strong>Serving:</strong> Aiken, Edgefield &amp; surrounding areas</p></div>
+  <div><h3>Explore</h3><ul><li><a href="services.html">Services</a></li><li><a href="gallery.html">Our Creations</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Get in Touch</a></li></ul></div>
+  <div><h3>Get in touch</h3><ul><li>[Add phone number]</li><li>[Add email address]</li><li>[Add Facebook / Instagram links]</li></ul></div>
+ </div>
+ <div class="copyright">© <span id="year"></span> Pots of Creation. All rights reserved. <span> | Replace all bracketed placeholders before publishing.</span></div>
+</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
